@@ -73,7 +73,7 @@ for i in range (5):
         "situacao": situacao
     })
 
-# só roda depois dos 5 alunos
+
 print("\n===== RESULTADO FINAL =====")
 
 for aluno in alunos:
